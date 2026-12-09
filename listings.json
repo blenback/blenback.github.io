@@ -23,10 +23,6 @@
     ]
   },
   {
-    "listing": "/publications.html",
-    "items": []
-  },
-  {
     "listing": "/index.html",
     "items": [
       "/presentations/2026_07_15_iemss.html",
@@ -79,5 +75,9 @@
       "/posts/2024-02-01-CV_update.html",
       "/posts/2023-11-30-nascent_announcement.html"
     ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": []
   }
 ]
