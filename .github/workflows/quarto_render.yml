@@ -47,8 +47,17 @@ on:
   workflow_dispatch:
   push:
     branches: main
+  # Sent by blenback/profi after a push to its main branch, so the
+  # pre-render step (fetch-assets.R) pulls the new YAML and rebuilds the site.
+  repository_dispatch:
+    types: [profi-updated]
 
 name: Quarto Publish
+
+# A profi push and a website push close together shouldn't publish twice at once.
+concurrency:
+  group: quarto-publish
+  cancel-in-progress: true
 
 jobs:
   build-deploy:
